@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Welcome to my simple calculator page!</h2>
+    <p id="numbers"></p>
+    <p id="result"></p>
+
+
+    <script> 
+        // Step 1: Get two numbers using prompt
+        let num1 = Number(prompt("Enter the first number:"));
+        let num2 = Number(prompt("Enter the second number:"));
+
+        //Numbers here
+        document.write("Numbers: " + num1 + " and " + num2);
+        document.write("<br>");
+        
+        // Step 2: Perform operations SUM
+        let sum = num1 + num2;
+        // Display the sum
+        document.write("Sum: " + sum);
+        document.write("<br>");
+
+        // Step 2: Perform operations DIFFERENCE
+            let diff = num1 - num2;
+        // Display the difference
+        document.write("Difference: " + diff);
+        document.write("<br>");
+        
+        // Step 2: Perform operations PRODUCT
+        let prod = num1 * num2;
+        // Display the product
+        document.write("Product: " + prod);
+
+
+        
+        // Step 4: Display results using innerHTML
+        // Display the numbers
+        document.getElementById("numbers").innerHTML =
+        "Numbers: " + num1 + " and " + num2; 
+
+        // Display the sum
+        document.getElementById("result").innerHTML =
+        "Sum: " + sum + "</br>" +
+        "Difference:" + diff +"</br>"+
+        "Product: " + prod + "</br>";
+</script>
+
+</body>
+</html>
